@@ -1,0 +1,70 @@
+{
+    "general": {
+        "app_name": "Nikk Engine - Beast Mode",
+        "verbose_mode": true
+    },
+    "telegram": {
+        "login_mode": "web_qr",
+        "web_url": "https://web.telegram.org/a/",
+        "bot_username": "gamefactorybot",
+        "default_profile": "default"
+    },
+    "engines": {
+        "stockfish": "JAR/engines/stockfish.exe"
+    },
+    "current_engine": "stockfish",
+    "engine_settings": {
+        "threads": 12,
+        "hash": 512,
+        "skill_level": 20,
+        "uci_limitstrength": false,
+        "ponder": true,
+        "move_overhead": 0,
+        "multipv": 1,
+        "think_time": 0.9,
+        "contempt": 20,
+        "slow_mover": 100
+    },
+    "automove": {
+        "enabled": true,
+        "random_from_top": 1,
+        "key": "A",
+        "key_code": null,
+        "smart_random_enabled": false,
+        "positive_percentage_threshold": 0,
+        "smart_random_negative_enabled": false,
+        "negative_percentage_threshold": 100,
+        "smart_random_configs": [],
+        "pre_click_delay": 5,
+        "post_click_delay": 5,
+        "speed": 2.0,
+        "approach_speed": 2.0,
+        "control": 1.0,
+        "humanization_enabled": false,
+        "random_move_enabled": false
+    },
+    "visualization": {
+        "theme_name": "Nikk Cyber Neon",
+        "arrow_opacity": 0.95,
+        "arrow_thickness": 3,
+        "arrow_score_size": 12,
+        "color_scheme": "cyber_neon",
+        "draw_on_opponent_turn": true,
+        "show_arrows": true,
+        "show_arrow_scores": true,
+        "show_info_bar": true,
+        "show_moves_gui": true,
+        "arrow_refresh_time": 0.0,
+        "show_eval_bar": true,
+        "multipv": 5,
+        "mistake_multipv": 5,
+        "show_opponent_arrows": true
+    },
+    "settings": {
+        "stealth_mode": false,
+        "auto_ponder": true
+    },
+    "engine_select_keys": {
+        "stockfish": "1"
+    }
+}
